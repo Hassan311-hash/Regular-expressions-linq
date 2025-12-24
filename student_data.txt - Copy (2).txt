@@ -1,0 +1,6 @@
+2021-arid-1234|ali@gmail.com
+2022-arid-5678|ahmad@yahoo.com
+2023-arid-1111|test@hotmail.com
+invalid-arid|wrong@gmail
+2021-arid-12|abc@gmail.com
+
